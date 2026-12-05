@@ -19,7 +19,7 @@ create table services (
 );
 alter table services enable row level security;
 
--- Who does the work (stylist, instructor...). Double-booking is per staff member.
+-- Who sees patients (the doctors). Double-booking is per staff member.
 create table staff (
   id uuid primary key default gen_random_uuid(),
   business_id uuid not null references businesses(id),
