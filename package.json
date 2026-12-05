@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "hello": "tsx --env-file=.env src/hello.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "db:test": "tsx --env-file=.env src/dbtest.ts"
   },
   "dependencies": {
     "postgres": "^4.2.0"
