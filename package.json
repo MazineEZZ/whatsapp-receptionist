@@ -1,0 +1,10 @@
+{
+  "name": "whatsapp-receptionist",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "hello": "tsx --env-file=.env src/hello.ts",
+    "typecheck": "tsc --noEmit"
+  }
+}
